@@ -1,0 +1,11 @@
+EDA Findings – Students Performance Dataset
+
+1. Dataset contains 1000 rows and 8 columns.
+2. No missing values were found in any column.
+3. Math, Reading, and Writing scores are numeric columns.
+4. Distribution of scores is approximately normal.
+5. A few outliers were detected in math scores using IQR method.
+6. Outliers were capped instead of removed to avoid data loss.
+7. Reading and Writing scores show strong positive correlation.
+8. Gender and parental education show moderate impact on scores.
+9. Data is clean and suitable for further machine learning analysis.
